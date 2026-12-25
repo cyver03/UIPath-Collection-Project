@@ -1,0 +1,17 @@
+﻿{
+  "Name": "txtAge",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "f6GjPWleiUytMUlMUxMoBA",
+  "Reference": "S2o64itAT0ihYBGrdOEeGg/f6GjPWleiUytMUlMUxMoBA",
+  "ParentRef": "S2o64itAT0ihYBGrdOEeGg/jAuX15JYXE6Xzf-C24ZdDQ",
+  "Created": "2026-12-24T08:00:54.0158829Z",
+  "Updated": "2026-12-24T08:01:55.3878726Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

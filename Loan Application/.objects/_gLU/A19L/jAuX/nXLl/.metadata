@@ -1,0 +1,17 @@
+﻿{
+  "Name": "txtLoanAmtRequested",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "nXLlUEfbjEyhzaCDdkehKA",
+  "Reference": "S2o64itAT0ihYBGrdOEeGg/nXLlUEfbjEyhzaCDdkehKA",
+  "ParentRef": "S2o64itAT0ihYBGrdOEeGg/jAuX15JYXE6Xzf-C24ZdDQ",
+  "Created": "2026-12-24T07:56:00.055742Z",
+  "Updated": "2026-12-24T07:56:12.3629631Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,17 @@
+﻿{
+  "Name": "txtYearlyIncome",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "hZiNcKPWRk6CKaTexah1qQ",
+  "Reference": "S2o64itAT0ihYBGrdOEeGg/hZiNcKPWRk6CKaTexah1qQ",
+  "ParentRef": "S2o64itAT0ihYBGrdOEeGg/jAuX15JYXE6Xzf-C24ZdDQ",
+  "Created": "2026-12-24T07:59:54.9333339Z",
+  "Updated": "2026-12-24T08:02:09.0465783Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

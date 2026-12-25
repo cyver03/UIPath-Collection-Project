@@ -1,0 +1,17 @@
+﻿{
+  "Name": "lblStatus",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "I_gmIQnfs0CufygLIu6oZA",
+  "Reference": "S2o64itAT0ihYBGrdOEeGg/I_gmIQnfs0CufygLIu6oZA",
+  "ParentRef": "S2o64itAT0ihYBGrdOEeGg/jAuX15JYXE6Xzf-C24ZdDQ",
+  "Created": "2026-12-24T08:23:30.7469753Z",
+  "Updated": "2026-12-24T08:26:45.8900103Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

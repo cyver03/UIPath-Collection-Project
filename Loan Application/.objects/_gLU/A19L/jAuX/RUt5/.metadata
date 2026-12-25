@@ -1,0 +1,17 @@
+﻿{
+  "Name": "lblLoanID",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "RUt5KxS82U-ipGIj0hOntw",
+  "Reference": "S2o64itAT0ihYBGrdOEeGg/RUt5KxS82U-ipGIj0hOntw",
+  "ParentRef": "S2o64itAT0ihYBGrdOEeGg/jAuX15JYXE6Xzf-C24ZdDQ",
+  "Created": "2026-12-25T08:47:15.1439009Z",
+  "Updated": "2026-12-25T08:47:23.1327746Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

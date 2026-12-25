@@ -1,0 +1,17 @@
+﻿{
+  "Name": "btnSubmitLoan",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "awoiW_H3nE-ixYL6MgGR7Q",
+  "Reference": "S2o64itAT0ihYBGrdOEeGg/awoiW_H3nE-ixYL6MgGR7Q",
+  "ParentRef": "S2o64itAT0ihYBGrdOEeGg/jAuX15JYXE6Xzf-C24ZdDQ",
+  "Created": "2026-12-24T08:03:10.8892194Z",
+  "Updated": "2026-12-24T08:05:17.5061889Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

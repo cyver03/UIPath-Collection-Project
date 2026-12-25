@@ -1,0 +1,17 @@
+﻿{
+  "Name": "btnApplyForAnotherLoan",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "1LjLqAvVSkKEiT9B3CuD5w",
+  "Reference": "S2o64itAT0ihYBGrdOEeGg/1LjLqAvVSkKEiT9B3CuD5w",
+  "ParentRef": "S2o64itAT0ihYBGrdOEeGg/jAuX15JYXE6Xzf-C24ZdDQ",
+  "Created": "2026-12-24T08:04:57.6109809Z",
+  "Updated": "2026-12-24T08:05:09.7015532Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

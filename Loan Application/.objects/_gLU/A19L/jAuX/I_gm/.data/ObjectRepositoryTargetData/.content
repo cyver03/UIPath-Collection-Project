@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="0Iv6prEtnEC-AjU45CP0DA" Reference="S2o64itAT0ihYBGrdOEeGg/I_gmIQnfs0CufygLIu6oZA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="uibank.uipath.com/loans/result/6b2e2f0d38d2360048f4df95/11/true" DesignTimeRectangle="272, 360, 823, 96" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H1' aaname=' You&amp;apos;ve been approved for a loan with UiBank! ' /&gt;" Guid="198c39ec-4b80-4a58-8541-7c7a5f70d73a" ScopeSelectorArgument="&lt;html app='chrome.exe' title='UiBank-Loan result' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7a4750c73315e7bad6a3afd93ce8c391.jpg" xmlns="">0J7QMANjThESdXEbykeA78g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
